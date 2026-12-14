@@ -27,7 +27,6 @@ else:
 
 ## Output
 
-Enter a number: 7
+<img width="1287" height="115" alt="image" src="https://github.com/user-attachments/assets/259131ad-3bef-4ca9-b7c4-cdc94c25ab09" />
 
-ODD
 ## Result

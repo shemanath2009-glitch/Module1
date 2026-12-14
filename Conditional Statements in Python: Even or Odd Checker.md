@@ -30,3 +30,5 @@ else:
 <img width="1287" height="115" alt="image" src="https://github.com/user-attachments/assets/259131ad-3bef-4ca9-b7c4-cdc94c25ab09" />
 
 ## Result
+
+"The Python program using if...else statements to check whether a number is even or odd was executed successfully. For the input 45, the output was ODD."

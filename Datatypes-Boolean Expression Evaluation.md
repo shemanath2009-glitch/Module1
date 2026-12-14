@@ -31,3 +31,5 @@ print("d:", d)
 <img width="1297" height="157" alt="image" src="https://github.com/user-attachments/assets/033d0e37-37f0-4272-83de-af10ed467d83" />
 
 ## Result
+
+"The Python program evaluating boolean and arithmetic expressions involving True and False was executed successfully, and the results were a = False, b = True, c = 2, and d = 9."
